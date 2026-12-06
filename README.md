@@ -12,3 +12,11 @@ Annunci gratuiti verificati da bacheche CH e IT, raccolti in un unico elenco con
 ## Aggiornamento
 
 Il dataset viene rigenerato dalle scansioni periodiche (tutti.ch, subito.it, bakeca.it, anibis e simili), con dedup per URL e rimozione dei morti/scaduti. Per aggiornare il sito: sostituire `annunci.json` e rigenerare `index.html` con lo stesso formato (titolo, categoria, luogo, fonte, url, immagine, descrizione, data).
+
+## Offertissime (prodotti nuovi)
+
+Sezione in cima al sito con offerte di prodotti **nuovi** a prezzo stracciato (prima ricerca: friggitrici ad aria ≤ 70 €).
+
+- **Dati:** `offerte.json` (titolo, negozio, prezzo, prezzo_pieno, valida_da, valida_fino, zona, note, url).
+- **Aggiornare:** modificare `offerte.json` e lanciare `python3 aggiorna_offerte.py` (filtra per `max_prezzo`, ordina per prezzo e incorpora i dati in `index.html`).
+- Le offerte scadute (`valida_fino` passata) vengono nascoste automaticamente dal sito.

@@ -1,0 +1,68 @@
+{
+  "aggiornato": "2026-12-06",
+  "ricerche": [
+    {
+      "id": "friggitrice-aria",
+      "titolo": "Friggitrici ad aria NUOVE fino a 70 €",
+      "max_prezzo": 70,
+      "solo_nuovo": true,
+      "offerte": [
+        {
+          "titolo": "Friggitrice ad aria Linda Melchioni 6,5 L, 8 programmi",
+          "negozio": "Iperal",
+          "prezzo": 27.90,
+          "prezzo_pieno": 59.90,
+          "valida_da": "2026-12-03",
+          "valida_fino": "2026-12-12",
+          "zona": "Supermercati Iperal in Lombardia (Como, Varese, Lecco, Milano, Monza-Brianza, Bergamo, Brescia, Sondrio)",
+          "note": "Sottocosto, 1.100 pezzi fino a esaurimento scorte",
+          "url": "https://www.anteprimavolantino.it/152416/volantino-iperal-dal-3-dicembre-2026/"
+        },
+        {
+          "titolo": "Friggitrice ad aria DCG 5 L",
+          "negozio": "Carrefour Market",
+          "prezzo": 29.90,
+          "prezzo_pieno": 49.90,
+          "valida_da": "2026-12-01",
+          "valida_fino": "2026-12-09",
+          "zona": "Carrefour Market (Italia)",
+          "note": "Prezzo con Carta SpesAmica PAYBACK",
+          "url": "https://www.anteprimavolantino.it/151412/volantino-carrefour-market-dal-1-dicembre-2026-in-anteprima/"
+        },
+        {
+          "titolo": "Friggitrice ad aria Nordmende 5 L",
+          "negozio": "Eurospin",
+          "prezzo": 29.99,
+          "prezzo_pieno": null,
+          "valida_da": "2026-11-26",
+          "valida_fino": "2026-12-09",
+          "zona": "Eurospin, volantino \"Sapori in Festa\" (può variare per punto vendita)",
+          "note": "Verifica sul volantino del tuo negozio",
+          "url": "https://www.telefonino.net/notizie/volantino-eurospin-tante-idee-per-natale-ce-anche-la-friggitrice-a-2999e/"
+        },
+        {
+          "titolo": "Friggitrice ad aria Innoliving INN-891 8 L, oblò e 7 programmi",
+          "negozio": "Carrefour Iper",
+          "prezzo": 39.90,
+          "prezzo_pieno": 69.90,
+          "valida_da": "2026-12-01",
+          "valida_fino": "2026-12-09",
+          "zona": "Ipermercati Carrefour (Italia)",
+          "note": "",
+          "url": "https://www.anteprimavolantino.it/151381/volantino-carrefour-iper-dal-1-dicembre-2026-in-anteprima/"
+        },
+        {
+          "titolo": "Friggitrice ad aria Akai XXL 10 L doppio cestello, 2400 W",
+          "negozio": "MD",
+          "prezzo": 59.00,
+          "prezzo_pieno": null,
+          "valida_da": "2026-12-01",
+          "valida_fino": "2026-12-13",
+          "zona": "Discount MD (Italia)",
+          "note": "Volantino \"La Tavola delle Feste\"",
+          "url": "https://www.anteprimavolantino.it/151171/volantino-md-dal-1-dicembre-2026/"
+        }
+      ]
+    }
+  ]
+}

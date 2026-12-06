@@ -21,7 +21,7 @@ def main():
             mancanti = [k for k in OBBLIGATORI if not o.get(k)]
             if mancanti:
                 sys.exit(f"Offerta senza {mancanti}: {o.get('titolo')}")
-            if o["prezzo"] <= r["max_prezzo"]:
+            if o["prezzo"] <= r["max_prezzo"] and o.get("voto", 0) >= r.get("min_voto", 0):
                 tenute.append(o)
         r["offerte"] = sorted(tenute, key=lambda o: o["prezzo"])
 

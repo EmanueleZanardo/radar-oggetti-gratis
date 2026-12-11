@@ -3,6 +3,7 @@
 Annunci gratuiti verificati da bacheche CH e IT, raccolti in un unico elenco con link diretto alla pagina originale di ogni annuncio.
 
 - **Dataset:** 279 annunci al 1 novembre 2026 (138 tutti.ch, 135 subito.it, 6 bakeca.it)
+- **Sito online:** https://emanuelezanardo.github.io/radar-oggetti-gratis/ (GitHub Pages dal ramo main, ogni push aggiorna il sito; Vercel non usato perché il team è bloccato)
 - **Sito:** apri `index.html` (funziona anche in locale, dati incorporati) oppure usa `annunci.json` come sorgente dati.
 - **Raggio:** circa 70 km in linea d'aria da Campione d'Italia: Ticino e province di Como, Varese, Lecco, Monza-Brianza, Milano.
 - **Inclusi:** veicoli, elettrodomestici funzionanti, mobili funzionali, attrezzi, elettronica funzionante, materiali riutilizzabili, gratis e bassissimo costo caso per caso.

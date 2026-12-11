@@ -1,27 +1,4 @@
 {
-  "aggiornato": "2026-12-06",
-  "ricerche": [
-    {
-      "id": "friggitrice-aria",
-      "titolo": "Friggitrici ad aria NUOVE, recensioni ≥ 4,5★, sotto 70 €",
-      "max_prezzo": 69.99,
-      "min_voto": 4.5,
-      "solo_nuovo": true,
-      "offerte": [
-        {
-          "titolo": "Philips Airfryer Serie 2000 NA231/00, 6,2 L, oblò, 13 funzioni",
-          "negozio": "Miglior prezzo su Trovaprezzi",
-          "prezzo": 58.69,
-          "prezzo_pieno": 119.99,
-          "voto": 4.7,
-          "n_recensioni": 250,
-          "valida_da": "2026-12-06",
-          "valida_fino": "2026-12-13",
-          "zona": "Online, spedizione gratuita",
-          "note": "Nuovo. Voto 4,7/5 su 250 recensioni (PcComponentes); prezzo variabile, verifica prima di comprare",
-          "url": "https://www.trovaprezzi.it/friggitrici/offerte/friggitrice-ad-aria-6-litri"
-        }
-      ]
-    }
-  ]
+  "aggiornato": "2026-12-11",
+  "ricerche": []
 }
